@@ -43,7 +43,12 @@ with Col1:
 with Col2:
     with st.container(border=True):
         st.markdown("### Português Brasileiro")
-        st.write("Conteúdo ou lições aqui.")
+        RespostaPTBR1 = st.text_input("Como se conjuga o verbo colorir na primeira pessoa singular no presente?")
+        if RespostaPTBR1 == "":
+            st.warning("Digitel algo."
+        else:
+            st.error("Errou)
+
 with Col3:
     with st.container(border=True):
         st.markdown("### Português de Portugal")
