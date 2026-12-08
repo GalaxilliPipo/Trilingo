@@ -29,7 +29,7 @@ with ColCentro:
 st.divider()
 
 # Cards ocupando a largura toda da tela
-Col1, Col2, Col3 = st.columns(3)
+Col1, Col2, Col3, Col4 = st.columns(4)
 with Col1:
     with st.container(border=True):
         st.markdown("### Inglês")
@@ -59,5 +59,16 @@ with Col3:
             st.success("Acertou!!!")
         elif NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no rabo." or NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no cu.":
             st.success("Acertou!!!")
+        else:
+            st.error("Errou")
+
+with Col4:
+    with st.container(border=True):
+        st.markdown("### Chinês Simplificado")
+        RespostaZHSP = st.text_input("Qual o nome do filme Ratatule(Filme do rato do caramba que não sei o nome) em chinês simplificado?")
+        if RespostaZHSP == "":
+            st.warning("Digite algo.")
+        elif NormalizarTexto(RespostaZHSP) == "a mobilização geral da gastronomia" or NormalizarTexto(RespostaPTPT) == "a mobilização geral da gastronomia.":
+            st.success("Você é um verdadeiro asiático!")
         else:
             st.error("Errou")
