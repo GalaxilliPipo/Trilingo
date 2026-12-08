@@ -68,7 +68,7 @@ with Col4:
         RespostaZHSP = st.text_input("Qual o nome do filme Ratatule(Filme do rato do caramba que não sei o nome) em chinês simplificado?")
         if RespostaZHSP == "":
             st.warning("Digite algo.")
-        elif NormalizarTexto(RespostaZHSP) == "a mobilização geral da gastronomia" or NormalizarTexto(RespostaPTPT) == "a mobilização geral da gastronomia.":
+        elif NormalizarTexto(RespostaZHSP) == "a mobilização geral da gastronomia" or NormalizarTexto(RespostaZHSP) == "a mobilização geral da gastronomia.":
             st.success("Você é um verdadeiro asiático!")
         else:
             st.error("Errou")
