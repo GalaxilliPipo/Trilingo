@@ -45,9 +45,9 @@ with Col2:
         st.markdown("### Português Brasileiro")
         RespostaPTBR1 = st.text_input("Como se conjuga o verbo colorir na primeira pessoa singular no presente?")
         if RespostaPTBR1 == "":
-            st.warning("Digitel algo."
+            st.warning("Digite algo.")
         else:
-            st.error("Errou)
+            st.error("Errou")
 
 with Col3:
     with st.container(border=True):
