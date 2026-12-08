@@ -55,9 +55,9 @@ with Col3:
         RespostaPTPT = st.text_input("Como se fala ”O menino levou uma vacina no bumbum“ em português de portugal?")
         if RespostaPTPT == "":
             st.warning("Digite algo.")
-        elif NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no rabo" or NormalizarTexto("RespostaPTPT") == "o puto levou uma pica no cu":
+        elif NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no rabo" or NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no cu":
             st.success("Acertou!!!")
-        elif NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no rabo." or NormalizarTexto("RespostaPTPT") == "o puto levou uma pica no cu.":
+        elif NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no rabo." or NormalizarTexto(RespostaPTPT) == "o puto levou uma pica no cu.":
             st.success("Acertou!!!")
         else:
             st.error("Errou")
